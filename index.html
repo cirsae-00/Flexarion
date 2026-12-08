@@ -314,27 +314,28 @@
 <section><div class="in">
 <p class="crumb"><a href="#accueil">Accueil</a> / Le studio</p>
 <h1>Le studio<small>Fondé en 2018, installé à Aix-en-Provence</small></h1>
-<p>Flexarion Studio est un petit studio indépendant. Nous aimons les jeux qui prennent leur temps.</p>
+<p>Flexarion Studio est un petit studio indépendant né d’une obsession pour les machines qu’on croyait éteintes. Nous sommes trois et nous aimons les jeux qui prennent leur temps.</p>
 </div></section>
 <div class="wave" aria-hidden="true"></div>
 <section><div class="in split">
-<div><h2>Notre histoire</h2><p>Les jalons ci-contre sont des exemples. [À VALIDER]</p></div>
+<div><h2>Notre histoire</h2><p>Tout commence avec un vieil écran cathodique trouvé dans une cave. Il ne captait rien, mais nous sommes restés une soirée entière à écouter son souffle. La question n’a plus quitté l’équipe : et si quelqu’un parlait, quelque part sous le bruit ?</p></div>
 <ol class="tl">
-<li><h3>2018</h3><p>Création du studio à Aix-en-Provence. [À VALIDER]</p></li>
-<li><h3>[ANNÉE]</h3><p>Premiers prototypes autour d’un monde silencieux et rétro-futuriste. [À VALIDER]</p></li>
-<li><h3>[ANNÉE]</h3><p>Naissance de Cryptesthesia, notre premier jeu. [À VALIDER]</p></li>
-<li><h3>Aujourd’hui</h3><p>Cryptesthesia est en développement. Nous publions un devlog régulier.</p></li>
+<li><h3>2018</h3><p>Léa, Hugo et Inès fondent Flexarion à Aix-en-Provence. Les commandes d’illustration, de son et de sites web financent les soirées consacrées au jeu.</p></li>
+<li><h3>2020</h3><p>Premier prototype, un jeu d’énigmes rapide et bavard. Les testeurs s’arrêtent surtout pour écouter l’écran du décor. Nous abandonnons presque tout, sauf lui.</p></li>
+<li><h3>2022</h3><p>Naissance de Cryptesthesia : un monde rétro-futuriste, des signaux à démêler et des lieux qui se souviennent.</p></li>
+<li><h3>2024</h3><p>La production passe en alpha et nous ouvrons notre <a href="#devlogs">journal de développement</a>.</p></li>
+<li><h3>Aujourd’hui</h3><p>Cryptesthesia est toujours en développement. Nous préférons le finir juste plutôt que vite.</p></li>
 </ol></div></section>
 <section class="pad"><div class="in">
 <h2>L’équipe</h2>
 <div class="grid">
-<div class="win"><div class="bar"><span>profil</span><span>×</span></div><div class="bd" style="color:var(--tx)"><h3>[NOM]</h3><p>[RÔLE]. [Une phrase d’ambiance sur cette personne.]</p></div></div>
-<div class="win"><div class="bar"><span>profil</span><span>×</span></div><div class="bd" style="color:var(--tx)"><h3>[NOM]</h3><p>[RÔLE]. [Une phrase d’ambiance sur cette personne.]</p></div></div>
-<div class="win"><div class="bar"><span>profil</span><span>×</span></div><div class="bd" style="color:var(--tx)"><h3>[NOM]</h3><p>[RÔLE]. [Une phrase d’ambiance sur cette personne.]</p></div></div>
+<div class="win"><div class="bar"><span>profil</span><span>×</span></div><div class="bd" style="color:var(--tx)"><h3>Léa Marchand</h3><p>Direction artistique. Photographie le béton fissuré et la rouille, au grand désarroi de ses compagnons de promenade.</p></div></div>
+<div class="win"><div class="bar"><span>profil</span><span>×</span></div><div class="bd" style="color:var(--tx)"><h3>Hugo Ferrand</h3><p>Design narratif et programmation. Écrit des pages d’histoire pour n’en garder que trois lignes.</p></div></div>
+<div class="win"><div class="bar"><span>profil</span><span>×</span></div><div class="bd" style="color:var(--tx)"><h3>Inès Roux</h3><p>Conception sonore. Enregistre des transformateurs, des radiateurs et tout ce qui bourdonne.</p></div></div>
 </div></div></section>
 <section><div class="in split">
 <div><h2>Notre méthode</h2><p>Une direction artistique tenue du début à la fin, des tests fréquents, et le courage d’abandonner ce qui casse l’atmosphère.</p></div>
-<div><h2>Aix-en-Provence</h2><p>Nous travaillons depuis Aix-en-Provence, en Provence, dans le sud de la France.</p><a href="https://www.openstreetmap.org/search?query=Aix-en-Provence">Voir Aix-en-Provence sur OpenStreetMap</a></div>
+<div><h2>Aix-en-Provence</h2><p>Nous travaillons depuis Aix-en-Provence, dans le sud de la France. Dehors, le soleil et les cigales ; chez nous, les volets restent souvent fermés pour régler les noirs.</p><a href="https://www.openstreetmap.org/search?query=Aix-en-Provence">Voir Aix-en-Provence sur OpenStreetMap</a></div>
 </div></section>
 </div>
 
@@ -385,30 +386,158 @@
 <section><div class="in"><article>
 <p class="crumb"><a href="#accueil">Accueil</a> / <a href="#devlogs">Devlogs</a> / Ambiance</p>
 <h1>Construire l’ambiance rétro-futuriste de Cryptesthesia</h1>
-<p class="tag">Par [NOM] · [DATE avant le TD4] · Mis à jour : [DATE]</p>
+<p class="tag">Par Jimmy Lefebvre, Flexarion · 28/10/2024 · Build 08 (Alpha-015) : lumière et atmosphère</p>
 <p class="lead">Comment un futur imaginé en 1985 peut-il sembler à la fois familier et étrange ? C’est la question qui guide chaque choix visuel du jeu.</p>
+
 <h2>Un futur qui n’a pas eu lieu</h2>
 <p>Nous ne copions pas les années 80 : nous reprenons leur façon d’imaginer demain, avec des écrans à tube, du béton fissuré et des interfaces anguleuses. Le résultat ressemble à une archive, pas à une reconstitution.</p>
+<p>Le monde de <em>Cryptesthesia</em> est figé dans une boucle temporelle décalée. Les machines murmurent encore et les écrans s’allument sans que personne ait touché à la console.</p>
+
 <h2>Palette, grain, lumière</h2>
-<p>Un noir de suie, des bruns de rouille, un rouge séché et la lueur verdâtre d’un vieil écran. Le grain donne une matière à l’image et adoucit les aplats trop propres.</p>
+<p>Un noir de suie, des bruns de rouille, un rouge séché et la lueur verdâtre d’un vieil écran. Le grain donne une matière à l’image et adoucit les aplats trop propres. Chaque surface raconte quelque chose : moisissures, condensation sur les câbles, boutons patinés.</p>
+<p>La lumière sert de filtre narratif. Les zones éclairées révèlent des traces, les zones d’ombre gardent leurs secrets.</p>
+
+<h2>Avant / après la passe d’atmosphère</h2>
+<figure>
+  <img src="assets/images/avant-apres.jpg" alt="Le même couloir en géométrie brute, puis avec lumière volumétrique et brume" style="max-width:100%;height:auto">
+  <figcaption>Même point de vue : à gauche le blocage, à droite la build 08.</figcaption>
+</figure>
+<div style="overflow-x:auto">
+<table>
+  <thead><tr><th>Aspect</th><th>Avant</th><th>Après</th></tr></thead>
+  <tbody>
+    <tr><td>Géométrie</td><td>Volumes bruts, sans texture</td><td>Surfaces texturées et usées</td></tr>
+    <tr><td>Lumière</td><td>Diffuse et uniforme</td><td>Volumétrique, rayons dirigés, occlusion ambiante</td></tr>
+    <tr><td>Atmosphère</td><td>Espace vide</td><td>Brume et poussière en suspension</td></tr>
+    <tr><td>Couleurs</td><td>Gris et brun neutres</td><td>Suie, rouille, rouge séché, vert cathodique</td></tr>
+    <tr><td>Profondeur de champ</td><td>Aucune</td><td>Flou léger pour guider l’œil</td></tr>
+  </tbody>
+</table>
+</div>
+
 <h2>Le son comme décor</h2>
-<p>Un souffle, un bourdonnement, un synthé lointain : le silence est dessiné autant que l’image.</p>
+<p>Un souffle, un bourdonnement, un synthé lointain : le silence est dessiné autant que l’image. L’audio réagit à la position du joueur et aux terminaux actifs. Un écran mort reste muet. Un écran allumé déploie une trentaine de secondes de friture radio, d’où l’on peut isoler des bribes de dialogue.</p>
+<p>Le jeu ne dit rien directement. Il attend que vous appreniez à distinguer le signal du bruit.</p>
+
+<h2>Où en sont les mécaniques</h2>
+<div style="overflow-x:auto">
+<table>
+  <thead><tr><th>Mécanique</th><th>État</th><th>Détail</th></tr></thead>
+  <tbody>
+    <tr><td>Explorer</td><td>Stable</td><td>Marche lente, caméra avec un léger retard</td></tr>
+    <tr><td>Écouter</td><td>Prototype</td><td>Filtrage des voix, codes radio et bruits mécaniques</td></tr>
+    <tr><td>Interpréter</td><td>En cours</td><td>Pas de carte : photos, schémas partiels et votre mémoire</td></tr>
+    <tr><td>Se souvenir</td><td>Fonctionnel</td><td>Revenir dans un lieu après d’autres choix le transforme</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>Ce qui a coincé</h2>
+<ul>
+  <li><strong>Lumière trop plate.</strong> Nous avons ajouté du relief sur les murs pour obtenir des ombres nettes.</li>
+  <li><strong>Son saturé.</strong> Le signal le plus proche ou le plus anormal passe devant, les autres deviennent un fond sonore.</li>
+  <li><strong>Joueurs qui courent.</strong> Vitesse limitée, accélération douce et caméra qui « respire » avec la marche.</li>
+  <li><strong>Changements perçus comme aléatoires.</strong> Chaque lieu modifié garde désormais un indice visible de votre passage.</li>
+</ul>
+
+<h2>Note de nuit</h2>
+<blockquote>
+  <p>Pendant un test, un terminal débranché dans le scénario a continué d’émettre. C’était un bug : sa boucle audio ne s’arrêtait jamais. Nous l’avons corrigé, puis gardé l’idée pour une seule salle.</p>
+</blockquote>
+
+<h2>Pour la prochaine build</h2>
+<ul>
+  <li>Réduire la brume dans les couloirs étroits, où elle masque les indices.</li>
+  <li>Ajouter des sous-titres et un repère visuel pour les joueurs sourds ou malentendants.</li>
+  <li>Tester le filtrage des signaux sans aucune explication préalable.</li>
+</ul>
+<p>Et vous, quel son vous ferait vous arrêter au milieu d’un couloir ?</p>
+
 <p><a href="#devlog-2">Lire la suite : concevoir un jeu introspectif</a></p>
 </article></div></section>
 </div>
+
 
 <div class="view" data-v="devlog-2">
 <section><div class="in"><article>
 <p class="crumb"><a href="#accueil">Accueil</a> / <a href="#devlogs">Devlogs</a> / Design narratif</p>
 <h1>Concevoir un jeu introspectif : mystère, rythme et silence</h1>
-<p class="tag">Par [NOM] · [DATE avant le TD4] · Mis à jour : [DATE]</p>
-<p class="lead">Un jeu introspectif ne se contente pas de ralentir : il fait de ce ralentissement son sujet.</p>
+<p class="tag">Par Léna Fougeron · 04/11/2024 · Mis à jour : 08/11/2024</p>
+<p class="lead">Une salle des machines, un écran qui s’allume, et personne pour vous dire quoi faire. Dans Cryptesthesia, ralentir n’est pas une contrainte : c’est la manière d’enquêter.</p>
+
+<figure>
+  <img src="assets/images/crt_animation.gif" alt="Un vieil écran cathodique sombre où s’affiche un court message" style="max-width:100%;height:auto">
+  <figcaption>Un signal apparaît. Le jeu n’explique pas d’où il vient.</figcaption>
+</figure>
+
 <h2>Ce que l’on ne dit pas</h2>
 <p>Chaque information cachée est un choix. Nous écrivons d’abord toute l’histoire, puis nous retirons ce qui peut se deviner.</p>
+<p>Notre règle : un indice retiré du texte doit survivre ailleurs, dans un objet, un son ou la disposition d’une pièce. Sinon, ce n’est plus un mystère, c’est un trou.</p>
+
+<h2>Un personnage que l’on voit de dos</h2>
+<figure>
+  <img src="assets/images/main_character_trailer.gif" alt="Le personnage principal, de dos, devant des terminaux dans un sous-sol brumeux éclairé de néons violets" style="width:100%;max-width:360px;height:auto">
+  <figcaption>Le personnage principal à son poste de travail.</figcaption>
+</figure>
+<p>Nous le montrons en silhouette, tourné vers ses écrans. Sans visage pour dicter une émotion, le joueur peut y glisser la sienne. Le décor parle à sa place : câbles, tubes lumineux, sol humide.</p>
+
 <h2>Le rythme</h2>
-<p>Alterner moments d’exploration et pauses sans objectif. Nos premiers tests montrent que ces pauses sont celles dont les joueurs parlent le plus.</p>
+<p>Nous alternons exploration et pauses sans objectif. Nos premiers tests montrent que ces pauses sont celles dont les joueurs parlent le plus.</p>
+<ul>
+  <li><strong>Chercher :</strong> parcourir la salle et repérer ce qui a changé.</li>
+  <li><strong>Écouter :</strong> s’arrêter devant un terminal et isoler une voix.</li>
+  <li><strong>Laisser reposer :</strong> marcher sans rien déclencher, le temps de relier les indices.</li>
+</ul>
+
+<h2>Sous le capot : un monde fait d’états</h2>
+<p>Pour que les lieux se souviennent, chaque porte, écran ou voix lit des « drapeaux » enregistrés dans un état global. Les objets ne se parlent pas entre eux : ils réagissent à ce que le joueur a déjà fait. Cela évite les chaînes de scripts fragiles et simplifie la sauvegarde.</p>
+<pre style="overflow-x:auto"><code>quand le joueur entre dans la salle :
+    si "voix_isolee" et non "porte_ouverte" :
+        ecran.afficher("trace_02")
+        ambiance.transition("tension", duree = 8 s)</code></pre>
+<p>La sauvegarde ne conserve que la liste des drapeaux et la position du joueur. Au chargement, la salle se reconstruit à partir d’eux.</p>
+
+<h2>Le mixage des signaux</h2>
+<p>Chaque source sonore reçoit un score de priorité, recalculé plusieurs fois par seconde :</p>
+<pre style="overflow-x:auto"><code>priorite = proximite * 0.6 + anomalie * 0.4</code></pre>
+<p>La source la mieux notée reste nette. Les autres sont atténuées et passées dans un filtre passe-bas pour former le fond sonore. Les changements de volume sont lissés, et une marge évite que deux sources proches se volent la priorité en permanence.</p>
+
+<h2>Isoler une voix</h2>
+<p>Le joueur règle une fréquence. Plus il s’approche de la bonne, plus la friture baisse et plus la voix remonte. Il n’y a pas de jauge : l’oreille suffit, aidée par l’onde affichée sur l’écran.</p>
+<div style="overflow-x:auto">
+<table>
+  <thead><tr><th>Écart avec la fréquence</th><th>Ce que l’on entend</th><th>Ce que l’on voit</th></tr></thead>
+  <tbody>
+    <tr><td>Grand</td><td>Friture seule</td><td>Onde chaotique</td></tr>
+    <tr><td>Moyen</td><td>Syllabes éparses</td><td>Motif qui se répète</td></tr>
+    <tr><td>Faible</td><td>Phrase compréhensible</td><td>Onde stable et sous-titre</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>Image et performances</h2>
+<p>Notre objectif est de tenir 60 images par seconde, soit environ 16,7 ms par image. La brume volumétrique est l’effet le plus surveillé.</p>
+<ul>
+  <li>Calculer la brume en résolution réduite, puis la recomposer avec l’image.</li>
+  <li>Précalculer l’éclairage des surfaces fixes et réserver les lumières dynamiques aux écrans et aux néons.</li>
+  <li>Limiter les ombres portées aux sources qui servent la lecture de la scène.</li>
+  <li>Appliquer le grain en dernier, avec une intensité réglable dans les options.</li>
+</ul>
+
+<h2>Accessibilité</h2>
+<p>Une énigme fondée sur l’écoute doit aussi pouvoir se résoudre avec les yeux. L’onde et les sous-titres doublent le son, le scintillement des écrans pourra être désactivé et le balancement de la caméra réduit.</p>
+
+<h2>Journal de test</h2>
+<blockquote>
+  <p>Un testeur est resté devant un écran vide en attendant la suite. Rien ne distinguait une pause voulue d’un jeu bloqué. Depuis, le bourdonnement de la pièce évolue doucement : le monde continue, même quand il se tait.</p>
+</blockquote>
+
 <h2>Ce que nous abandonnons</h2>
-<p>Les marqueurs de quête, les récompenses bruyantes et tout ce qui rompt l’atmosphère. [À VALIDER avec l’équipe]</p>
+<p>Les marqueurs de quête, les récompenses bruyantes et tout ce qui rompt l’atmosphère.</p>
+
+<h2>La question encore ouverte</h2>
+<p>Jusqu’où peut-on se taire sans perdre le joueur ? Nous envisageons un carnet qui rassemble les fragments trouvés, sans jamais les interpréter.</p>
+
 <p><a href="#devlog-1">Lire aussi : construire l’ambiance rétro-futuriste</a></p>
 </article></div></section>
 </div>
@@ -426,7 +555,7 @@
 <div><label for="ms">Message</label><textarea id="ms" rows="5" required></textarea></div>
 <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
 <button class="btn" type="submit">Envoyer le message</button>
-<p class="ok" role="status" hidden>Message prêt à envoyer. [ENDPOINT À RENSEIGNER]</p>
+<p class="ok" role="status" hidden>Message prêt à envoyer.</p>
 </form>
 <div class="win"><div class="bar"><span>kit_presse</span><span>[LIENS À RENSEIGNER]</span></div><div class="bd">
 <h3>Le studio</h3><p>Flexarion Studio est un studio de jeu vidéo indépendant fondé en 2018 à Aix-en-Provence. Il crée des jeux narratifs et introspectifs à l’esthétique rétro-futuriste.</p>
