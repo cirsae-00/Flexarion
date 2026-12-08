@@ -106,3 +106,62 @@ nav a{white-space:nowrap}
 .grid:has(.bar span:only-child){grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){.moon,.belt span{animation:none}.belt span{padding-left:0}}
+
+/* Devlogs : tableaux (à coller après la section « Devlogs ») */
+article div:has(>table){margin:1.6rem 0;background:var(--sf);border:1px solid var(--ln);border-top:2px solid var(--acc);box-shadow:4px 4px 0 #000}
+article table{width:100%;min-width:32rem;border-collapse:collapse;font:400 .95rem/1.5 var(--sa);text-align:left}
+article th,article td{padding:.75rem 1rem;text-align:left;vertical-align:top}
+article th{font:700 .95rem var(--px);color:var(--acc);border-bottom:1px solid var(--ln)}
+article td{color:var(--mu)}
+article td:first-child{color:var(--tx);font-weight:500}
+article tbody tr+tr{border-top:1px solid var(--ln)}
+article tbody tr:hover{background:var(--vd)}
+
+/* Devlogs : code, citations, images, listes */
+article pre{margin:1.4rem 0;padding:1rem 1.2rem;background:var(--void);border:1px solid var(--ln);border-left:2px solid var(--pri);font:400 .9rem/1.6 ui-monospace,monospace;color:var(--tx)}
+article blockquote{margin:1.6rem 0;padding-left:1.2rem;border-left:2px solid var(--acc)}
+article blockquote p{font:italic 400 1.25rem/1.5 var(--se)}
+article figure{margin:2rem 0}
+article figure img{display:block;border:1px solid var(--ln);border-radius:4px}
+article figcaption{margin-top:.6rem;font:400 .9rem var(--sa);color:var(--mu)}
+article li{margin-bottom:.5rem}
+article li::marker{color:var(--acc)}
+
+/* Animations discrètes. À coller tout à la fin de la feuille de style. */
+@media (prefers-reduced-motion:no-preference){
+
+/* Changement de page : léger fondu */
+.view.on{animation:page .45s ease-out}
+@keyframes page{from{opacity:0}}
+
+/* Survols doux */
+a,nav a{transition:color .2s,box-shadow .2s}
+article tbody tr{transition:background .2s}
+.win{transition:translate .25s ease,border-color .25s}
+.win:hover{translate:0 -3px;border-color:var(--acc)}
+
+/* Effets liés au défilement (ignorés si le navigateur ne les gère pas) */
+@supports (animation-timeline:view()){
+
+/* Apparition des blocs */
+article>:not(h1,.crumb,.tag,.lead),
+section:not(.hero) .in>:not(article),
+ol.tl li{
+  animation:monte linear both;
+  animation-timeline:view();
+  animation-range:entry 0px entry 140px;
+}
+@keyframes monte{from{opacity:0;translate:0 24px}}
+
+/* Barre de progression sous l'en-tête */
+header::after{
+  content:"";position:absolute;left:0;bottom:-1px;width:100%;height:2px;
+  background:linear-gradient(90deg,var(--pri),var(--acc));
+  transform-origin:left;
+  animation:progres linear both;
+  animation-timeline:scroll(root);
+}
+@keyframes progres{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+
+}
+}
