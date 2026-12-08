@@ -320,17 +320,31 @@
 <section><div class="in split">
 <div><h2>Notre histoire</h2><p>Les jalons ci-contre sont des exemples. [À VALIDER]</p></div>
 <ol class="tl">
+<<<<<<< Updated upstream
 <li><h3>2018</h3><p>Création du studio à Aix-en-Provence. [À VALIDER]</p></li>
 <li><h3>[ANNÉE]</h3><p>Premiers prototypes autour d’un monde silencieux et rétro-futuriste. [À VALIDER]</p></li>
 <li><h3>[ANNÉE]</h3><p>Naissance de Cryptesthesia, notre premier jeu. [À VALIDER]</p></li>
 <li><h3>Aujourd’hui</h3><p>Cryptesthesia est en développement. Nous publions un devlog régulier.</p></li>
+=======
+<li><h3>2018</h3><p> Léna, Jimmy et Lilian fondent Flexarion à Aix-en-Provence. Les commandes d’illustration, de son et de sites web financent les soirées consacrées au jeu.</p></li>
+<li><h3>2020</h3><p>Premier prototype, un jeu d’énigmes rapide et bavard. Les testeurs s’arrêtent surtout pour écouter l’écran du décor. Nous abandonnons presque tout, sauf lui.</p></li>
+<li><h3>2022</h3><p>Naissance de Cryptesthesia : un monde rétro-futuriste, des signaux à démêler et des lieux qui se souviennent.</p></li>
+<li><h3>2024</h3><p>La production passe en alpha et nous ouvrons notre <a href="#devlogs">journal de développement</a>.</p></li>
+<li><h3>Aujourd’hui</h3><p>Cryptesthesia est toujours en développement. Nous préférons le finir juste plutôt que vite.</p></li>
+>>>>>>> Stashed changes
 </ol></div></section>
 <section class="pad"><div class="in">
 <h2>L’équipe</h2>
 <div class="grid">
+<<<<<<< Updated upstream
 <div class="win"><div class="bar"><span>profil</span><span>×</span></div><div class="bd" style="color:var(--tx)"><h3>[NOM]</h3><p>[RÔLE]. [Une phrase d’ambiance sur cette personne.]</p></div></div>
 <div class="win"><div class="bar"><span>profil</span><span>×</span></div><div class="bd" style="color:var(--tx)"><h3>[NOM]</h3><p>[RÔLE]. [Une phrase d’ambiance sur cette personne.]</p></div></div>
 <div class="win"><div class="bar"><span>profil</span><span>×</span></div><div class="bd" style="color:var(--tx)"><h3>[NOM]</h3><p>[RÔLE]. [Une phrase d’ambiance sur cette personne.]</p></div></div>
+=======
+<div class="win"><div class="bar"><span>profil</span><span>×</span></div><div class="bd" style="color:var(--tx)"><h3> Léna Fougeron</h3><p>Direction artistique. Photographie le béton fissuré et la rouille, au grand désarroi de ses compagnons de promenade.</p></div></div>
+<div class="win"><div class="bar"><span>profil</span><span>×</span></div><div class="bd" style="color:var(--tx)"><h3>Jimmy Lefebvre</h3><p>Design narratif et programmation. Écrit des pages d’histoire pour n’en garder que trois lignes.</p></div></div>
+<div class="win"><div class="bar"><span>profil</span><span>×</span></div><div class="bd" style="color:var(--tx)"><h3>Lilian Chevremont</h3><p>Conception sonore. Enregistre des transformateurs, des radiateurs et tout ce qui bourdonne.</p></div></div>
+>>>>>>> Stashed changes
 </div></div></section>
 <section><div class="in split">
 <div><h2>Notre méthode</h2><p>Une direction artistique tenue du début à la fin, des tests fréquents, et le courage d’abandonner ce qui casse l’atmosphère.</p></div>
@@ -392,7 +406,47 @@
 <h2>Palette, grain, lumière</h2>
 <p>Un noir de suie, des bruns de rouille, un rouge séché et la lueur verdâtre d’un vieil écran. Le grain donne une matière à l’image et adoucit les aplats trop propres.</p>
 <h2>Le son comme décor</h2>
+<<<<<<< Updated upstream
 <p>Un souffle, un bourdonnement, un synthé lointain : le silence est dessiné autant que l’image.</p>
+=======
+<p>Un souffle, un bourdonnement, un synthé lointain : le silence est dessiné autant que l’image. L’audio réagit à la position du joueur et aux terminaux actifs. Un écran mort reste muet. Un écran allumé déploie une trentaine de secondes de friture radio, d’où l’on peut isoler des bribes de dialogue.</p>
+<p>Le jeu ne dit rien directement. Il attend que vous appreniez à distinguer le signal du bruit.</p>
+
+<h2>Où en sont les mécaniques</h2>
+<div style="overflow-x:auto">
+<table>
+  <thead><tr><th>Mécanique</th><th>État</th><th>Détail</th></tr></thead>
+  <tbody>
+    <tr><td>Explorer</td><td>Stable</td><td>Marche lente, caméra avec un léger retard</td></tr>
+    <tr><td>Écouter</td><td>Prototype</td><td>Filtrage des voix, codes radio et bruits mécaniques</td></tr>
+    <tr><td>Interpréter</td><td>En cours</td><td>Pas de carte : photos, schémas partiels et votre mémoire</td></tr>
+    <tr><td>Se souvenir</td><td>Fonctionnel</td><td>Revenir dans un lieu après d’autres choix le transforme</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>Ce qui a coincé</h2>
+<ul>
+  <li><strong>Lumière trop plate.</strong> Nous avons ajouté du relief sur les murs pour obtenir des ombres nettes.</li>
+  <li><strong>Son saturé.</strong> Le signal le plus proche ou le plus anormal passe devant, les autres deviennent un fond sonore.</li>
+  <li><strong>Joueurs qui courent.</strong> Vitesse limitée, accélération douce et caméra qui « respire » avec la marche.</li>
+  <li><strong>Changements perçus comme a Lénatoires.</strong> Chaque lieu modifié garde désormais un indice visible de votre passage.</li>
+</ul>
+
+<h2>Note de nuit</h2>
+<blockquote>
+  <p>Pendant un test, un terminal débranché dans le scénario a continué d’émettre. C’était un bug : sa boucle audio ne s’arrêtait jamais. Nous l’avons corrigé, puis gardé l’idée pour une seule salle.</p>
+</blockquote>
+
+<h2>Pour la prochaine build</h2>
+<ul>
+  <li>Réduire la brume dans les couloirs étroits, où elle masque les indices.</li>
+  <li>Ajouter des sous-titres et un repère visuel pour les joueurs sourds ou malentendants.</li>
+  <li>Tester le filtrage des signaux sans aucune explication préalable.</li>
+</ul>
+<p>Et vous, quel son vous ferait vous arrêter au milieu d’un couloir ?</p>
+
+>>>>>>> Stashed changes
 <p><a href="#devlog-2">Lire la suite : concevoir un jeu introspectif</a></p>
 </article></div></section>
 </div>
